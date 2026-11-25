@@ -1,6 +1,6 @@
 # Giorgio Sarno
 
-**AI Software Engineer at Replika**
+**LLM inference & kernels (vLLM, SGLang, llama.cpp · C/CUDA/Metal) · agents & memory @replika · local AI & OSS contributor · Theoretical Physics PhD**
 
 My work centers on large language model inference, from serving models efficiently to planning GPU capacity. I also build infrastructure for AI agents, covering tool use, background tasks, and coordination across multiple agents, and I contribute to a memory layer that supports them.
 
