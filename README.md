@@ -1,27 +1,34 @@
 # Giorgio Sarno
 
-**LLM inference & kernels (vLLM, SGLang, llama.cpp · C/CUDA/Metal) · agents & memory @replika · local AI & OSS contributor · Theoretical Physics PhD**
+**AI Software Engineer at Replika · Independent local AI research & open source · PhD in Theoretical Physics**
 
-My work centers on large language model inference, from serving models efficiently to planning GPU capacity. I also build infrastructure for AI agents, covering tool use, background tasks, and coordination across multiple agents, and I contribute to a memory layer that supports them.
+I work on LLM inference systems — from production serving (vLLM, SGLang, GPU capacity, latency/cost trade-offs) to low-level local inference kernels in C/C++, CUDA, and Metal (`llama.cpp`). At Replika, I also build agent infrastructure (tool use, background tasks, multi-agent coordination) and contribute to a long-term memory layer.
 
-Before this, I worked in data platforms and production machine learning. I designed and deployed custom embedding models for matching industrial parts, and I led a team that brought time series models into production for fleet monitoring. Earlier still, my PhD research in Marseille explored numerical approaches to quantum gravity. Along the way I wrote open source C libraries, including sl2cfoam, with CUDA kernels for GPU parallelization.
+Outside work, I publish independent local AI experiments and notes at [Controra Research](https://controra-research.com/) and contribute to open-source inference tooling. My background is in theoretical physics: during my PhD in Marseille, I worked on numerical approaches to quantum gravity and wrote open-source C libraries (including `sl2cfoam`) with CUDA kernels for GPU parallelization.
 
-## Experience
+## Selected research & open source
 
-- **Replika AI · AI Software Engineer** (Oct 2025–present): LLM inference with vLLM and SGLang, GPU sizing, API routing, agent infrastructure, and memory systems.
-- **Sparrow Parts · Head of Data & AI** (Feb–Oct 2025): custom embedding models for industrial part matching and direction for the data platform.
-- **Mate · Founding AI Engineer** (2024–2025, part-time): an event driven recommendation system, cold start matching, and behavioral signals.
-- **Stratio · AI Team Lead** (2022–Feb 2025): production time series models for fleet monitoring and automotive diagnostics.
-- **Knots Analytics · Co-founder** (2020–2023): route optimization for the marine industry and product and technical direction.
-- **Centre de Physique Théorique de Marseille · Research Scientist · PhD** (2017–2020): numerical quantum gravity research and open source C libraries with CUDA kernels.
+- [**sparse-decode-bench**](https://github.com/topppg/sparse-decode-bench) — Training-free page-sparse decoding in `llama.cpp` on consumer GPUs: speed and RULER evaluations ([write-up](https://controra-research.com/research/sparse-decode/)).
+- [**weight-splice-lab**](https://github.com/topppg/weight-splice-lab) — Testing whether an LLM agent can add a capability to a pretrained model by writing weights directly, without gradients ([write-up](https://controra-research.com/research/weight-splice/)).
+- [**gauge-attention**](https://github.com/topppg/gauge-attention) — PyTorch prototype for learned position-dependent rotary transport in attention.
+- [**spiritboard**](https://github.com/topppg/spiritboard) — Local dashboard for tracking coding-agent sessions at a glance.
+- [**memory-integrity-lab**](https://github.com/topppg/memory-integrity-lab) & [**mcp-faultlab**](https://github.com/topppg/mcp-faultlab) — Evaluation and fault-injection harnesses for agent memory and MCP tool use.
 
-## Technical skills
+## Focus & stack
 
-- **LLM serving:** vLLM, SGLang, KV caching, LLM evaluation
-- **Agents and retrieval:** agent orchestration, MCP, memory systems, RAG
-- **Machine learning:** PyTorch, embeddings, recommendation systems, time series models
-- **Engineering:** Python, FastAPI, Kubernetes, Docker, C, CUDA
+- **Inference & kernels:** vLLM, SGLang, llama.cpp, KV caching, C/C++, CUDA, Metal
+- **Agents & memory:** multi-agent orchestration, MCP, memory systems, RAG, LLM evaluation
+- **ML & infrastructure:** PyTorch, embeddings, Python, FastAPI, Kubernetes, Docker
+
+## Background
+
+- **Replika AI · AI Software Engineer** (Oct 2025–present): LLM serving (vLLM/SGLang), GPU sizing, API routing, agent infrastructure, and memory systems.
+- **Sparrow Parts · Head of Data & AI** (Feb–Oct 2025): custom embedding models for industrial part matching and data-platform direction.
+- **Mate · Founding AI Engineer** (2024–2025, part-time): event-driven recommendation system, cold-start matching, and behavioral signals.
+- **Stratio · AI Team Lead** (2022–Feb 2025): production time-series models for fleet monitoring and automotive diagnostics.
+- **Knots Analytics · Co-founder** (2020–2023): route optimization for the marine industry.
+- **Centre de Physique Théorique de Marseille · Research Scientist · PhD** (2017–2020): numerical quantum gravity and open-source C/CUDA libraries (`sl2cfoam`).
 
 ## Links
 
-[Website](https://giorgiosarno.com/) · [LinkedIn](https://www.linkedin.com/in/giorgio-sarno/) · [X](https://x.com/giorgiosrn) · [GitHub](https://github.com/topppg)
+[Website](https://giorgiosarno.com/) · [Controra Research](https://controra-research.com/) · [LinkedIn](https://www.linkedin.com/in/giorgio-sarno/) · [X](https://x.com/giorgiosrn)
